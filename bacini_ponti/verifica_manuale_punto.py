@@ -85,12 +85,22 @@ ds = gdal.Open(p('reticolo.tif'))
 gt = ds.GetGeoTransform()
 ci, ri = int((x - gt[0]) / gt[1]), int((y - gt[3]) / gt[5])
 xs, ys = gt[0] + (ci + 0.5) * gt[1], gt[3] + (ri + 0.5) * gt[5]
-acc = gdal.Open(p('accumulo.tif')).ReadAsArray()[ri, ci]
+A_acc = gdal.Open(p('accumulo.tif')).ReadAsArray()
+acc = A_acc[ri, ci]
+nota_sez = 'cella che contiene il punto scelto'
+if acc < soglia:
+    # come l'aggancio del codice e la "cella del reticolo piu' vicina" del manuale: cella adiacente con accumulo massimo
+    w = A_acc[ri - 1:ri + 2, ci - 1:ci + 2]
+    di, dj = np.unravel_index(np.nanargmax(w), w.shape)
+    ri, ci = ri - 1 + di, ci - 1 + dj
+    xs, ys = gt[0] + (ci + 0.5) * gt[1], gt[3] + (ri + 0.5) * gt[5]
+    nota_sez = f'la cella del punto drena {acc:.0f} celle (sotto la soglia): cella adiacente con accumulo massimo'
+    acc = A_acc[ri, ci]
 with open(p('sezione.csv'), 'w') as f:
     f.write(f'id,X,Y\n{ID},{xs:.2f},{ys:.2f}\n')
 run('A4', 'native:createpointslayerfromtable', {'INPUT': testo(p('sezione.csv')), 'XFIELD': 'X',
     'YFIELD': 'Y', 'TARGET_CRS': 'EPSG:32633', 'OUTPUT': p('sezione.gpkg')})
-crono.write(f'A4 sezione: cella che contiene il punto scelto, centro {xs:.2f}, {ys:.2f}; accumulo {acc}\n\n')
+crono.write(f'A4 sezione: {nota_sez}, centro {xs:.2f}, {ys:.2f}; accumulo {acc}\n\n')
 misure.update(XS=xs, YS=ys, accumulo_sezione=float(acc))
 
 # A5 - bacino
@@ -98,7 +108,9 @@ run('A5', 'grass7:r.water.outlet', {'input': p('direzioni.tif'), 'coordinates': 
     'GRASS_REGION_CELLSIZE_PARAMETER': 5, 'output': p('bacino.tif')})
 run('A5', 'gdal:polygonize', {'INPUT': p('bacino.tif'), 'BAND': 1, 'FIELD': 'DN', 'OUTPUT': p('bacino_tutti.gpkg')})
 run('A5', 'native:extractbyexpression', {'INPUT': p('bacino_tutti.gpkg'), 'EXPRESSION': '"DN" = 1',
-    'OUTPUT': p('bacino_poligono.gpkg')})
+    'OUTPUT': p('bacino_pezzi.gpkg')})
+# pezzi del bacino che si toccano solo per uno spigolo: un solo poligono
+run('A5', 'native:dissolve', {'INPUT': p('bacino_pezzi.gpkg'), 'FIELD': [], 'OUTPUT': p('bacino_poligono.gpkg')})
 
 # A6 - controllo del bordo
 b = vlayer(p('bacino_poligono.gpkg')).extent()
