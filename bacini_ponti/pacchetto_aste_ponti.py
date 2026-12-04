@@ -26,6 +26,9 @@ os.makedirs(out, exist_ok=True)
 GRUPPI = {82: 'punto 4 - multi-asta', 90: 'punto 4 - multi-asta', 98: 'punto 5 - da verificare',
           107: 'punto 5 - da verificare', 108: 'punto 5 - da verificare', 109: 'punto 5 - da verificare',
           111: 'punto 5 - da verificare'}
+# controllo su tutto il database: altri ponti sotto cui passa piu' di un corso d'acqua di una certa importanza
+for _i in (78, 79, 62, 10, 74, 84, 94, 37, 57, 31, 162, 190, 146):
+    GRUPPI[_i] = 'candidati multi-asta - controllo'
 IDS = list(GRUPPI)
 P = pd.read_csv(os.path.join(ric, 'ponti.csv')).set_index('id')
 D = pd.read_csv(os.path.join(ric, 'parametri morfologici.csv')); D['ID'] = D.ID.astype(int); D = D.set_index('ID')
