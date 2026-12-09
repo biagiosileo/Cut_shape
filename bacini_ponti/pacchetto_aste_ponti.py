@@ -3,6 +3,7 @@ Materiale per valutare visivamente quale asta attraversa i ponti multi-asta e da
 (ombreggiatura del rilievo dal DEM a 5 m, reticolo del codice, tracciato del ponte, incroci con l'area, bacini delle
 aste) e un GeoPackage con gli stessi layer per il progetto QGIS con sfondo satellitare.
 Uso: python pacchetto_aste_ponti.py <cartella incroci_5m_b> <ricalcolo_212> <cartella verifiche 5 ponti> <out_dir>
+        [ID separati da virgola: solo questi ponti]
 """
 import os
 import sys
@@ -28,8 +29,8 @@ GRUPPI = {82: 'punto 4 - multi-asta', 90: 'punto 4 - multi-asta', 98: 'punto 5 -
           111: 'punto 5 - da verificare'}
 # controllo su tutto il database: altri ponti sotto cui passa piu' di un corso d'acqua di una certa importanza
 for _i in (78, 79, 62, 10, 74, 84, 94, 37, 57, 31, 162, 190, 146):
-    GRUPPI[_i] = 'candidati multi-asta - controllo'
-IDS = list(GRUPPI)
+    GRUPPI[_i] = 'compatibile - piu\' aste sotto il ponte'
+IDS = [int(v) for v in sys.argv[5].split(',')] if len(sys.argv) > 5 else list(GRUPPI)
 P = pd.read_csv(os.path.join(ric, 'ponti.csv')).set_index('id')
 D = pd.read_csv(os.path.join(ric, 'parametri morfologici.csv')); D['ID'] = D.ID.astype(int); D = D.set_index('ID')
 tr = Transformer.from_crs(4326, 32633, always_xy=True)
@@ -55,8 +56,9 @@ for i in IDS:
             g = Bi[Bi.ID == int(q.id)].geometry.union_all()
             bac.append({'ID_ponte': i, 'Asta': f'incrocio {int(q.id)}', 'A_km2': round(g.area / 1e6, 3), 'geometry': g})
 # 98: fosso sul tracciato KML (sotto 0.1 km2, verifica con la procedura del manuale)
-g98 = gpd.read_file(os.path.join(ver, 'ID98', 'qgis', 'punto_b', 'p98b_bacino.gpkg')).geometry.union_all()
-bac.append({'ID_ponte': 98, 'Asta': 'fosso sul tracciato KML (verifica)', 'A_km2': round(g98.area / 1e6, 3), 'geometry': g98})
+if 98 in IDS:
+    g98 = gpd.read_file(os.path.join(ver, 'ID98', 'qgis', 'punto_b', 'p98b_bacino.gpkg')).geometry.union_all()
+    bac.append({'ID_ponte': 98, 'Asta': 'fosso sul tracciato KML (verifica)', 'A_km2': round(g98.area / 1e6, 3), 'geometry': g98})
 S = gpd.GeoDataFrame(sez, crs=32633); Pt = gpd.GeoDataFrame(pti, crs=32633)
 B = gpd.GeoDataFrame(bac, crs=32633).sort_values('A_km2', ascending=False)
 B['Etichetta'] = [f'{i}: {a:g} km2' for i, a in zip(B.ID_ponte, B.A_km2)]
