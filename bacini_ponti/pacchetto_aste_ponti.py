@@ -28,6 +28,8 @@ GRUPPI = {82: 'punto 4 - multi-asta', 90: 'punto 4 - multi-asta', 98: 'punto 5 -
           107: 'punto 5 - da verificare', 108: 'punto 5 - da verificare', 109: 'punto 5 - da verificare',
           111: 'punto 5 - da verificare'}
 # controllo su tutto il database: altri ponti sotto cui passa piu' di un corso d'acqua di una certa importanza
+for _i in (58, 164, 174, 196):
+    GRUPPI[_i] = 'punto 2 - refuso'
 for _i in (78, 79, 62, 10, 74, 84, 94, 37, 57, 31, 162, 190, 146):
     GRUPPI[_i] = 'compatibile - piu\' aste sotto il ponte'
 IDS = [int(v) for v in sys.argv[5].split(',')] if len(sys.argv) > 5 else list(GRUPPI)
@@ -59,6 +61,12 @@ for i in IDS:
 if 98 in IDS:
     g98 = gpd.read_file(os.path.join(ver, 'ID98', 'qgis', 'punto_b', 'p98b_bacino.gpkg')).geometry.union_all()
     bac.append({'ID_ponte': 98, 'Asta': 'fosso sul tracciato KML (verifica)', 'A_km2': round(g98.area / 1e6, 3), 'geometry': g98})
+# 164: sezione piu' vicina con l'area della relazione (0.79 km2, a 1.2 km dal ponte), da confronto_164
+f164 = os.path.join(os.path.dirname(os.path.abspath(ver)), 'confronto_164', 'bacino_relazione_tutti.gpkg')
+if 164 in IDS and os.path.exists(f164):
+    g = gpd.read_file(f164); g = g[g.DN == 1].geometry.union_all()
+    bac.append({'ID_ponte': 164, 'Asta': 'area pari alla relazione, a 1.2 km dal ponte', 'A_km2': round(g.area / 1e6, 3),
+                'geometry': g})
 S = gpd.GeoDataFrame(sez, crs=32633); Pt = gpd.GeoDataFrame(pti, crs=32633)
 B = gpd.GeoDataFrame(bac, crs=32633).sort_values('A_km2', ascending=False)
 B['Etichetta'] = [f'{i}: {a:g} km2' for i, a in zip(B.ID_ponte, B.A_km2)]
