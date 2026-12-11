@@ -78,6 +78,13 @@ if os.path.exists(f_g):
 S.to_file(f_g, layer='sezioni_codice', driver='GPKG'); Pt.to_file(f_g, layer='aste_sotto_il_ponte', driver='GPKG')
 T.to_file(f_g, layer='tracciato_ponte', driver='GPKG'); B.to_file(f_g, layer='bacini_aste', driver='GPKG')
 R.to_file(f_g, layer='reticolo', driver='GPKG')
+# posizione del ponte nel database: linea tra coordinata iniziale e finale
+cc = os.path.join(os.path.dirname(os.path.abspath(ric)), 'ricalcolo', 'coordinate', 'controllo_coordinate.gpkg')
+if os.path.exists(cc):
+    DSb = gpd.read_file(cc, layer='db_attraversamento_inizio_fine').to_crs(32633)
+    DSb = DSb[DSb.ID.isin(IDS)][['ID', 'geometry']].copy()
+    DSb['Lungh_m'] = DSb.length.round(1)
+    DSb.to_file(f_g, layer='ponte_database', driver='GPKG')
 
 # immagini
 dem = os.path.join(ric, 'dem5m_unico.tif')

@@ -41,6 +41,9 @@ l = layer('aste_sotto_il_ponte', 'Aste sotto il ponte: incrocio con il reticolo 
           QgsMarkerSymbol.createSimple({'name': 'diamond', 'color': '255,212,0', 'size': '4', 'outline_color': 'black'}))
 etichette(l, 'Etichetta', 10, '#003c8f')
 layer('tracciato_ponte', 'Ponte (tracciato KML)', QgsLineSymbol.createSimple({'line_color': '227,26,28', 'line_width': '1.6'}))
+if QgsVectorLayer(f'{g}|layername=ponte_database', 'x', 'ogr').isValid():
+    layer('ponte_database', 'Ponte nel database (coordinata iniziale - finale)',
+          QgsLineSymbol.createSimple({'line_color': '255,0,255', 'line_width': '1.0', 'line_style': 'dash'}))
 layer('reticolo', 'Reticolo del codice (aste oltre 0.1 km2)',
       QgsLineSymbol.createSimple({'line_color': '31,95,191', 'line_width': '0.5'}))
 l = layer('bacini_aste', 'Bacini delle aste (uno per asta)')
