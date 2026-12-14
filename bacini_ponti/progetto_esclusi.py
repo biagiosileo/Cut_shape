@@ -1,7 +1,7 @@
 """
 Progetto QGIS dei ponti esclusi dal livello 2 (esclusi.gpkg creato da esclusi_gis_csv.py): sfondo Google Satellite
 (acceso), Google Maps e OpenStreetMap; un segnalibro per ponte (raggruppati per punto della revisione).
-Uso (PyQGIS): python progetto_esclusi.py <cartella con esclusi.gpkg>
+Uso (PyQGIS): python progetto_esclusi.py <cartella con il gpkg> [nome del gpkg senza estensione, default esclusi]
 """
 import os
 import sys
@@ -12,7 +12,8 @@ from qgis.core import (QgsApplication, QgsBookmark, QgsCategorizedSymbolRenderer
                        QgsVectorLayer, QgsVectorLayerSimpleLabeling)
 
 app = QgsApplication([], False); app.initQgis()
-cart = os.path.abspath(sys.argv[1]); g = os.path.join(cart, 'esclusi.gpkg')
+cart = os.path.abspath(sys.argv[1]); NOME = sys.argv[2] if len(sys.argv) > 2 else 'esclusi'
+g = os.path.join(cart, NOME + '.gpkg')
 prj = QgsProject.instance(); prj.setCrs(QgsCoordinateReferenceSystem('EPSG:32633'))
 prj.writeEntryBool('Paths', '/Absolute', False)
 root = prj.layerTreeRoot()
@@ -34,8 +35,10 @@ def layer(t, nome, sym=None):
     prj.addMapLayer(l, False); root.addLayer(l); return l
 
 
-l = layer('punto_codice', 'Ponti esclusi: punto usato dal codice (attributi: motivazione, aree, CdA, azione)',
-          QgsMarkerSymbol.createSimple({'name': 'circle', 'color': '0,166,90', 'size': '4', 'outline_color': 'black'}))
+l = layer('punto_codice', 'Ponti scartati: punto usato dal codice (attributi: motivazione, aree, CdA, azione, stato)')
+l.setRenderer(QgsCategorizedSymbolRenderer('Stato', [
+    QgsRendererCategory(v, QgsMarkerSymbol.createSimple({'name': 'circle', 'color': c, 'size': '4.5', 'outline_color': 'black'}), e)
+    for v, c, e in (('escluso', '227,26,28', 'escluso'), ('in sospeso', '255,212,0', 'in sospeso (decisione del revisore)'))]))
 etichette(l, 'Etichetta', 10)
 l = layer('punto_corretto', 'Punto sull\'asta corretta (109, 196: coordinate del CSV definitivo)',
           QgsMarkerSymbol.createSimple({'name': 'diamond', 'color': '255,212,0', 'size': '5', 'outline_color': 'black'}))
@@ -65,4 +68,4 @@ for f in QgsVectorLayer(f'{g}|layername=punto_codice', 's', 'ogr').getFeatures()
             b = t.geometry().boundingBox(); b.grow(150); e.combineExtentWith(b)
     k = QgsBookmark(); k.setName(f"{i} - {f['Categoria']} ({f['Stato']})"); k.setGroup(f"punto {f['Punto']}")
     k.setExtent(QgsReferencedRectangle(e, prj.crs())); bm.addBookmark(k)
-print(prj.write(os.path.join(cart, 'esclusi.qgs')), len(bm.bookmarks()))
+print(prj.write(os.path.join(cart, NOME + '.qgs')), len(bm.bookmarks()))
