@@ -55,8 +55,12 @@ P.sort_values('ID').to_excel(os.path.join(out, 'parametri_morfologici.xlsx'), in
 Q = pd.read_csv(os.path.join(ref, 'parametri morfologici.csv'))
 Q['ID'] = Q.ID.astype(int)
 Q = Q.set_index('ID').loc[P.ID]
-num = [c for c in P.columns if c != 'ID' and pd.api.types.is_numeric_dtype(P[c])]
-D = (P.set_index('ID')[num] - Q[num]).abs()
+num = [c for c in P.columns if c != 'ID' and pd.api.types.is_numeric_dtype(P[c]) and not pd.api.types.is_bool_dtype(P[c])]
+boo = [c for c in P.columns if pd.api.types.is_bool_dtype(P[c])]
+D = (P.set_index('ID')[num].astype(float) - Q[num].astype(float)).abs()
+for c in boo:
+    D[c] = (P.set_index('ID')[c] != Q[c]).astype(float)
+num = num + boo
 conf = pd.DataFrame({'ID': D.index, 'Diff_max_assoluta': D.max(axis=1).values,
                      'Colonne_diverse': [', '.join(c for c in num if D.loc[i, c] > 1e-9) for i in D.index]})
 conf.to_csv(os.path.join(out, 'confronto_con_ricalcolo_212.csv'), index=False)
