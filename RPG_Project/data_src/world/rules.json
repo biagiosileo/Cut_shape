@@ -1,0 +1,25 @@
+{
+  "start_map": "town_01",
+  "respawn": {"map": "town_01", "x": 7, "y": 6, "facing": "down"},
+  "stab": 1.25,
+  "crit_chance": 0.125,
+  "crit_multiplier": 1.5,
+  "random_min": 0.6,
+  "burn_fraction": 0.0625,
+  "heal_fraction": 0.3,
+  "max_attack_stage": 3,
+  "max_level": 30,
+  "max_party": 4,
+  "trainer_exp_multiplier": 1.5,
+  "ai_random_chance": 0.2,
+  "ai_heal_below": 0.4,
+  "struggle": {"name": "Spintone", "type": "Normal", "power": 30, "accuracy": 100, "priority": 0, "effect": "", "effect_chance": 0},
+  "types": {
+    "Normal": {"label": "Normale"},
+    "Fire": {"label": "Fuoco", "strong": ["Grass"], "weak": ["Water", "Fire"]},
+    "Grass": {"label": "Erba", "strong": ["Water"], "weak": ["Fire", "Grass"]},
+    "Water": {"label": "Acqua", "strong": ["Fire"], "weak": ["Grass", "Water"]}
+  },
+  "strong_multiplier": 1.2,
+  "weak_multiplier": 0.9
+}

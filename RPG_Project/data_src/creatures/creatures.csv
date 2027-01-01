@@ -1,0 +1,4 @@
+"id","name","type1","hp","attack","defense","speed","base_exp","catch_rate","sprite","learnset","description"
+1,"Flamaro","Fire",46,49,44,62,90,0.6,"flamaro","4:1|1:1|6:7","Volpe-salamandra: la coda resta accesa anche sotto la pioggia."
+2,"Mossling","Grass",55,52,50,40,90,0.6,"mossling","4:1|2:1|5:7","Un sasso coperto di muschio che ha deciso di camminare."
+3,"Gocciolo","Water",50,53,49,50,90,0.6,"gocciolo","4:1|3:1|6:7","Nasce dalle sorgenti e si scioglie dal ridere."

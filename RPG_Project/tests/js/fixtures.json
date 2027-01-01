@@ -1,0 +1,3000 @@
+{
+  "rng": [
+    0.000944073312424157,
+    0.571362864026503,
+    0.256809423331548,
+    0.447673637162742,
+    0.65413948272082,
+    0.966970416701851,
+    0.628984615033951,
+    0.716352303845972,
+    0.0420589489126852,
+    0.227522964229585,
+    0.761006326303355,
+    0.536376989230689,
+    0.453647154594607,
+    0.00179943628692973,
+    0.860589006385109,
+    0.491927215592902,
+    0.818623884962231,
+    0.793551011846192,
+    0.500892827520563,
+    0.597677245083115
+  ],
+  "damage": [
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 4
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 6
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 8
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 26
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 7
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 11
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 36
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 7
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 3
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 7
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 6
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 10
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 32
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 8
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 13
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 45
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 1
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 7
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 3
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 0.85,
+      "result": 9
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 4
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 11
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 4
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 6
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 15
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 13
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 20
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 65
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 17
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 27
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 90
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 3
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 4
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 3
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 4
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 4
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 14
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 7
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 18
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 6
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 14
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 7
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 19
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 16
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 25
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 81
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 22
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 34
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 112
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 3
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 3
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 3
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 4
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 6
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 5
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 7
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 17
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 6
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 8
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 0.85,
+      "result": 23
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 7
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 10
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 8
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 13
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 43
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 11
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 18
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 60
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 1
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 9
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 12
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 9
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 5
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 12
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 11
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 17
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 54
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 14
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 23
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 76
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 2
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 3
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 11
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 6
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 0.6,
+      "random": 1.4321,
+      "result": 15
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 6
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 8
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 19
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 8
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 10
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 25
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 22
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 34
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 109
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 29
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 46
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 152
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 5
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 7
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 4
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 5
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 8
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 7
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 9
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 23
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 8
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 12
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 31
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 8
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 10
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 24
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 10
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 13
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 32
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 28
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 43
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 137
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 37
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 58
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 7,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 190
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 5
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 6
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 8
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 6
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 6
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 6,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 10
+    },
+    {
+      "level": 1,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 9
+    },
+    {
+      "level": 5,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 12
+    },
+    {
+      "level": 30,
+      "power": 30,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 29
+    },
+    {
+      "level": 1,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 11
+    },
+    {
+      "level": 5,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 15
+    },
+    {
+      "level": 30,
+      "power": 42,
+      "attack": 41,
+      "defense": 38,
+      "stab": 1.25,
+      "effect": 1.5,
+      "random": 1.4321,
+      "result": 39
+    }
+  ],
+  "capture": [
+    {
+      "rate": 0.2,
+      "hp": 1,
+      "status": false,
+      "result": 0.193333333333333
+    },
+    {
+      "rate": 0.6,
+      "hp": 1,
+      "status": false,
+      "result": 0.58
+    },
+    {
+      "rate": 1,
+      "hp": 1,
+      "status": false,
+      "result": 0.95
+    },
+    {
+      "rate": 0.2,
+      "hp": 10,
+      "status": false,
+      "result": 0.133333333333333
+    },
+    {
+      "rate": 0.6,
+      "hp": 10,
+      "status": false,
+      "result": 0.4
+    },
+    {
+      "rate": 1,
+      "hp": 10,
+      "status": false,
+      "result": 0.666666666666667
+    },
+    {
+      "rate": 0.2,
+      "hp": 20,
+      "status": false,
+      "result": 0.0666666666666667
+    },
+    {
+      "rate": 0.6,
+      "hp": 20,
+      "status": false,
+      "result": 0.2
+    },
+    {
+      "rate": 1,
+      "hp": 20,
+      "status": false,
+      "result": 0.333333333333333
+    },
+    {
+      "rate": 0.2,
+      "hp": 1,
+      "status": true,
+      "result": 0.29
+    },
+    {
+      "rate": 0.6,
+      "hp": 1,
+      "status": true,
+      "result": 0.87
+    },
+    {
+      "rate": 1,
+      "hp": 1,
+      "status": true,
+      "result": 0.95
+    },
+    {
+      "rate": 0.2,
+      "hp": 10,
+      "status": true,
+      "result": 0.2
+    },
+    {
+      "rate": 0.6,
+      "hp": 10,
+      "status": true,
+      "result": 0.6
+    },
+    {
+      "rate": 1,
+      "hp": 10,
+      "status": true,
+      "result": 0.95
+    },
+    {
+      "rate": 0.2,
+      "hp": 20,
+      "status": true,
+      "result": 0.1
+    },
+    {
+      "rate": 0.6,
+      "hp": 20,
+      "status": true,
+      "result": 0.3
+    },
+    {
+      "rate": 1,
+      "hp": 20,
+      "status": true,
+      "result": 0.5
+    }
+  ],
+  "exp": [
+    {
+      "level": 2,
+      "gain": 38
+    },
+    {
+      "level": 5,
+      "gain": 96
+    },
+    {
+      "level": 13,
+      "gain": 250
+    }
+  ],
+  "battles": [
+    {
+      "a": 1,
+      "b": 1,
+      "level": 5,
+      "seed": 7,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [25, 25],
+        [21, 18],
+        [17, 13],
+        [13, 10],
+        [10, 6],
+        [6, 2],
+        [6, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "level": 5,
+      "seed": 7,
+      "winner": "b",
+      "turns": 5,
+      "trace": [
+        [24, 25],
+        [16, 22],
+        [11, 18],
+        [4, 13],
+        [0, 8]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "level": 5,
+      "seed": 7,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [26, 24],
+        [23, 19],
+        [19, 10],
+        [14, 5],
+        [9, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "level": 5,
+      "seed": 7,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [25, 24],
+        [22, 16],
+        [18, 11],
+        [13, 4],
+        [8, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "level": 5,
+      "seed": 7,
+      "winner": "a",
+      "turns": 8,
+      "trace": [
+        [27, 26],
+        [24, 22],
+        [19, 18],
+        [16, 14],
+        [13, 10],
+        [10, 7],
+        [5, 3],
+        [5, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "level": 5,
+      "seed": 7,
+      "winner": "b",
+      "turns": 5,
+      "trace": [
+        [25, 25],
+        [16, 22],
+        [11, 17],
+        [4, 13],
+        [0, 13]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "level": 5,
+      "seed": 7,
+      "winner": "b",
+      "turns": 5,
+      "trace": [
+        [24, 26],
+        [19, 23],
+        [10, 19],
+        [5, 14],
+        [0, 9]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "level": 5,
+      "seed": 7,
+      "winner": "a",
+      "turns": 6,
+      "trace": [
+        [25, 25],
+        [22, 16],
+        [17, 11],
+        [12, 7],
+        [6, 1],
+        [6, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "level": 5,
+      "seed": 7,
+      "winner": "b",
+      "turns": 7,
+      "trace": [
+        [26, 25],
+        [22, 20],
+        [15, 15],
+        [11, 10],
+        [7, 5],
+        [3, 1],
+        [0, 1]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "level": 12,
+      "seed": 7,
+      "winner": "b",
+      "turns": 9,
+      "trace": [
+        [43, 43],
+        [34, 43],
+        [27, 38],
+        [22, 30],
+        [16, 23],
+        [10, 23],
+        [6, 17],
+        [3, 9],
+        [0, 9]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "level": 12,
+      "seed": 7,
+      "winner": "b",
+      "turns": 6,
+      "trace": [
+        [43, 45],
+        [30, 40],
+        [27, 35],
+        [15, 30],
+        [4, 25],
+        [0, 21]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "level": 12,
+      "seed": 7,
+      "winner": "b",
+      "turns": 8,
+      "trace": [
+        [45, 42],
+        [40, 34],
+        [40, 28],
+        [33, 20],
+        [25, 14],
+        [16, 9],
+        [5, 2],
+        [0, 2]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "level": 12,
+      "seed": 7,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [45, 43],
+        [40, 30],
+        [40, 35],
+        [33, 26],
+        [26, 13],
+        [20, 3],
+        [20, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "level": 12,
+      "seed": 7,
+      "winner": "a",
+      "turns": 12,
+      "trace": [
+        [47, 46],
+        [43, 40],
+        [43, 50],
+        [37, 41],
+        [31, 34],
+        [26, 28],
+        [22, 18],
+        [30, 18],
+        [25, 14],
+        [17, 7],
+        [10, 1],
+        [5, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "level": 12,
+      "seed": 7,
+      "winner": "b",
+      "turns": 8,
+      "trace": [
+        [44, 44],
+        [31, 39],
+        [31, 48],
+        [25, 38],
+        [16, 31],
+        [10, 25],
+        [4, 20],
+        [0, 20]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "level": 12,
+      "seed": 7,
+      "winner": "b",
+      "turns": 7,
+      "trace": [
+        [42, 45],
+        [34, 40],
+        [34, 34],
+        [23, 29],
+        [14, 24],
+        [7, 17],
+        [0, 8]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "level": 12,
+      "seed": 7,
+      "winner": "a",
+      "turns": 9,
+      "trace": [
+        [44, 44],
+        [39, 31],
+        [39, 24],
+        [33, 15],
+        [28, 10],
+        [37, 10],
+        [32, 5],
+        [39, 5],
+        [39, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "level": 12,
+      "seed": 7,
+      "winner": "b",
+      "turns": 9,
+      "trace": [
+        [45, 44],
+        [40, 37],
+        [40, 29],
+        [32, 23],
+        [26, 18],
+        [21, 14],
+        [13, 9],
+        [6, 5],
+        [0, 5]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "level": 5,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [25, 26],
+        [21, 23],
+        [18, 19],
+        [13, 12],
+        [9, 8],
+        [3, 5],
+        [3, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "level": 5,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 6,
+      "trace": [
+        [27, 23],
+        [20, 17],
+        [15, 12],
+        [10, 8],
+        [6, 4],
+        [0, 1]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "level": 5,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [25, 23],
+        [19, 18],
+        [14, 11],
+        [10, 4],
+        [6, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "level": 5,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [25, 22],
+        [21, 18],
+        [17, 11],
+        [13, 5],
+        [13, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "level": 5,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 7,
+      "trace": [
+        [26, 24],
+        [23, 20],
+        [19, 16],
+        [14, 12],
+        [10, 8],
+        [4, 4],
+        [0, 4]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "level": 5,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 6,
+      "trace": [
+        [26, 23],
+        [18, 18],
+        [12, 14],
+        [6, 9],
+        [2, 4],
+        [0, 4]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "level": 5,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 6,
+      "trace": [
+        [25, 24],
+        [18, 20],
+        [13, 16],
+        [6, 12],
+        [1, 8],
+        [0, 1]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "level": 5,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [26, 22],
+        [21, 14],
+        [17, 8],
+        [12, 2],
+        [12, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "level": 5,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [26, 26],
+        [21, 21],
+        [16, 18],
+        [10, 13],
+        [6, 7],
+        [2, 3],
+        [2, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "level": 12,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 10,
+      "trace": [
+        [46, 50],
+        [41, 44],
+        [37, 38],
+        [32, 28],
+        [26, 23],
+        [21, 18],
+        [16, 18],
+        [9, 10],
+        [4, 2],
+        [0, 2]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "level": 12,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 9,
+      "trace": [
+        [52, 50],
+        [44, 44],
+        [44, 36],
+        [35, 28],
+        [23, 25],
+        [14, 20],
+        [8, 16],
+        [2, 8],
+        [0, 4]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "level": 12,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 8,
+      "trace": [
+        [43, 50],
+        [40, 38],
+        [35, 38],
+        [35, 29],
+        [29, 22],
+        [24, 17],
+        [20, 8],
+        [13, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "level": 12,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 8,
+      "trace": [
+        [46, 52],
+        [43, 43],
+        [38, 43],
+        [35, 35],
+        [29, 25],
+        [25, 13],
+        [22, 4],
+        [15, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "level": 12,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 15,
+      "trace": [
+        [48, 52],
+        [44, 46],
+        [44, 52],
+        [40, 46],
+        [34, 42],
+        [29, 35],
+        [23, 29],
+        [18, 24],
+        [18, 34],
+        [12, 27],
+        [20, 27],
+        [14, 23],
+        [8, 13],
+        [1, 8],
+        [0, 1]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "level": 12,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 16,
+      "trace": [
+        [47, 52],
+        [43, 45],
+        [43, 52],
+        [36, 46],
+        [30, 41],
+        [24, 34],
+        [20, 27],
+        [16, 22],
+        [16, 32],
+        [11, 32],
+        [11, 41],
+        [11, 49],
+        [7, 40],
+        [2, 33],
+        [2, 41],
+        [0, 41]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "level": 12,
+      "seed": 1234,
+      "winner": "b",
+      "turns": 8,
+      "trace": [
+        [46, 51],
+        [37, 46],
+        [31, 46],
+        [24, 40],
+        [18, 30],
+        [14, 22],
+        [6, 16],
+        [0, 4]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "level": 12,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [52, 51],
+        [46, 43],
+        [39, 35],
+        [32, 29],
+        [22, 22],
+        [14, 13],
+        [14, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "level": 12,
+      "seed": 1234,
+      "winner": "a",
+      "turns": 11,
+      "trace": [
+        [47, 51],
+        [43, 44],
+        [38, 36],
+        [32, 36],
+        [28, 29],
+        [25, 22],
+        [20, 15],
+        [16, 15],
+        [14, 10],
+        [10, 4],
+        [10, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "level": 5,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [26, 24],
+        [21, 20],
+        [17, 16],
+        [12, 11],
+        [9, 7],
+        [5, 3],
+        [2, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "level": 5,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 5,
+      "trace": [
+        [24, 25],
+        [17, 25],
+        [9, 20],
+        [4, 13],
+        [0, 8]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "level": 5,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [26, 23],
+        [21, 23],
+        [16, 18],
+        [9, 7],
+        [4, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "level": 5,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [25, 24],
+        [20, 21],
+        [16, 17],
+        [12, 7],
+        [7, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "level": 5,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 7,
+      "trace": [
+        [27, 25],
+        [22, 22],
+        [16, 18],
+        [12, 14],
+        [9, 10],
+        [6, 6],
+        [0, 6]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "level": 5,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 6,
+      "trace": [
+        [25, 25],
+        [25, 20],
+        [19, 16],
+        [13, 8],
+        [6, 4],
+        [0, 4]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "level": 5,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 5,
+      "trace": [
+        [23, 26],
+        [18, 22],
+        [9, 18],
+        [1, 14],
+        [0, 9]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "level": 5,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 5,
+      "trace": [
+        [25, 25],
+        [25, 19],
+        [21, 13],
+        [13, 7],
+        [13, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "level": 5,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 6,
+      "trace": [
+        [26, 24],
+        [20, 19],
+        [14, 14],
+        [10, 6],
+        [4, 2],
+        [4, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "level": 12,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 10,
+      "trace": [
+        [45, 42],
+        [37, 36],
+        [30, 30],
+        [25, 30],
+        [25, 24],
+        [22, 17],
+        [18, 13],
+        [13, 8],
+        [9, 3],
+        [9, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "level": 12,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 6,
+      "trace": [
+        [44, 45],
+        [34, 45],
+        [21, 38],
+        [12, 28],
+        [2, 20],
+        [0, 20]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "level": 12,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [45, 41],
+        [37, 41],
+        [30, 34],
+        [19, 17],
+        [11, 5],
+        [6, 5],
+        [3, 0]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "level": 12,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 6,
+      "trace": [
+        [45, 44],
+        [37, 40],
+        [31, 34],
+        [25, 20],
+        [18, 7],
+        [18, 0]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "level": 12,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 8,
+      "trace": [
+        [47, 45],
+        [40, 41],
+        [32, 35],
+        [25, 29],
+        [21, 22],
+        [16, 16],
+        [8, 10],
+        [0, 5]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "level": 12,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 8,
+      "trace": [
+        [44, 45],
+        [44, 38],
+        [36, 32],
+        [28, 21],
+        [19, 15],
+        [9, 10],
+        [2, 5],
+        [0, 5]
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "level": 12,
+      "seed": 987654,
+      "winner": "b",
+      "turns": 5,
+      "trace": [
+        [41, 45],
+        [33, 38],
+        [19, 32],
+        [8, 26],
+        [0, 18]
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "level": 12,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 6,
+      "trace": [
+        [45, 44],
+        [45, 35],
+        [39, 27],
+        [28, 19],
+        [22, 10],
+        [22, 0]
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "level": 12,
+      "seed": 987654,
+      "winner": "a",
+      "turns": 7,
+      "trace": [
+        [45, 43],
+        [37, 36],
+        [29, 29],
+        [29, 17],
+        [23, 8],
+        [17, 5],
+        [17, 0]
+      ]
+    }
+  ]
+}

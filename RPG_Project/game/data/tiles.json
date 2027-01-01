@@ -1,0 +1,116 @@
+[
+ {
+  "id": 1,
+  "char": ".",
+  "name": "erba",
+  "solid": false,
+  "encounter": false
+ },
+ {
+  "id": 2,
+  "char": ",",
+  "name": "fiori",
+  "solid": false,
+  "encounter": false
+ },
+ {
+  "id": 3,
+  "char": "=",
+  "name": "sentiero",
+  "solid": false,
+  "encounter": false
+ },
+ {
+  "id": 4,
+  "char": "\"",
+  "name": "erba alta",
+  "solid": false,
+  "encounter": true
+ },
+ {
+  "id": 5,
+  "char": "T",
+  "name": "albero",
+  "solid": true,
+  "encounter": false
+ },
+ {
+  "id": 6,
+  "char": "~",
+  "name": "acqua",
+  "solid": true,
+  "encounter": false,
+  "anim_id": 16
+ },
+ {
+  "id": 7,
+  "char": "#",
+  "name": "staccionata",
+  "solid": true,
+  "encounter": false
+ },
+ {
+  "id": 8,
+  "char": "R",
+  "name": "tetto",
+  "solid": true,
+  "encounter": false
+ },
+ {
+  "id": 9,
+  "char": "W",
+  "name": "muro",
+  "solid": true,
+  "encounter": false
+ },
+ {
+  "id": 10,
+  "char": "O",
+  "name": "finestra",
+  "solid": true,
+  "encounter": false
+ },
+ {
+  "id": 11,
+  "char": "D",
+  "name": "porta",
+  "solid": false,
+  "encounter": false
+ },
+ {
+  "id": 12,
+  "char": "B",
+  "name": "ponte",
+  "solid": false,
+  "encounter": false
+ },
+ {
+  "id": 13,
+  "char": "_",
+  "name": "pavimento",
+  "solid": false,
+  "encounter": false
+ },
+ {
+  "id": 14,
+  "char": "I",
+  "name": "parete interna",
+  "solid": true,
+  "encounter": false
+ },
+ {
+  "id": 15,
+  "char": "M",
+  "name": "tappeto",
+  "solid": false,
+  "encounter": false
+ },
+ {
+  "id": 17,
+  "char": "X",
+  "name": "muro esterno",
+  "solid": true,
+  "encounter": false
+ }
+]
+

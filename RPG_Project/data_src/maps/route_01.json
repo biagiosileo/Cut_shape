@@ -1,0 +1,51 @@
+{
+  "id": "route_01",
+  "name": "Sentiero dei Salici",
+  "tile_size": 16,
+  "rows": [
+    "TTTTTTTTTTTTTTTTTT",
+    "TTTTTT......TTTTTT",
+    "TTTTT...,,...TTTTT",
+    "TTTTT........TTTTT",
+    "TTTTTTT.==.TTTTTTT",
+    "TTTTTTTT=TTTTTTTTT",
+    "T.....,.==..,....T",
+    "T.\"\"\"\"..==...\"\"\".T",
+    "T.\"\"\"\"..==...\"\"\".T",
+    "T.\"\"\"\"..====.\"\"\".T",
+    "T\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"T",
+    "~~~~~~~~~~~B~~~~~~",
+    "~~~~~~~~~~~B~~~~~~",
+    "T..........=.....T",
+    "T.,...======.....T",
+    "T.\"\"\"\"=..TTT.....T",
+    "T.\"\"\"\"=..TTT.\"\"\".T",
+    "T.\"\"\"\"=......\"\"\".T",
+    "T.....=......\"\"\".T",
+    "T.....====.......T",
+    "T.\"\"\"\"\".==..,....T",
+    "T.\"\"\"\"\".==.......T",
+    "T.......==...TTT.T",
+    "TTT.....==....TTTT",
+    "TTTTTT..==..TTTTTT",
+    "TTTTTTTT==TTTTTTTT"
+  ],
+  "spawn": {"x": 8, "y": 24, "facing": "up"},
+  "encounters": {"rate": 0.14, "table": [
+    {"creature_id": 1, "weight": 3, "min": 2, "max": 4},
+    {"creature_id": 2, "weight": 4, "min": 2, "max": 4},
+    {"creature_id": 3, "weight": 3, "min": 2, "max": 4}]},
+  "objects": [
+    {"id": "lia", "type": "npc", "sprite": "lia", "x": 11, "y": 19, "facing": "left", "events": [
+      {"when": ["!lia_gift"], "run": "lia_gift"}, {"when": [], "run": "lia_after"}]},
+    {"id": "rino_block", "type": "npc", "sprite": "rino", "x": 8, "y": 5, "facing": "down", "when": ["!rino_beaten"], "events": [{"when": [], "run": "rino_fight"}]},
+    {"id": "rino_calm", "type": "npc", "sprite": "rino", "x": 10, "y": 6, "facing": "left", "when": ["rino_beaten"], "events": [{"when": [], "run": "rino_after"}]},
+    {"id": "sign_route", "type": "prop", "sprite": "sign", "x": 7, "y": 23, "events": [{"when": [], "run": "sign_route"}]},
+    {"id": "spring", "type": "prop", "sprite": "fountain", "x": 13, "y": 13, "events": [{"when": [], "run": "fountain"}]},
+    {"id": "route_bells", "type": "item", "sprite": "bell", "item": "bell", "n": 2, "x": 16, "y": 22},
+    {"id": "route_berry", "type": "item", "sprite": "berry", "item": "berry", "n": 2, "x": 2, "y": 13},
+    {"id": "lantern", "type": "prop", "sprite": "lantern", "x": 8, "y": 2, "when": ["!lantern"], "events": [{"when": [], "run": "take_lantern"}]},
+    {"id": "south_l", "type": "warp", "x": 8, "y": 25, "to": {"map": "town_01", "x": 9, "y": 1, "facing": "down"}},
+    {"id": "south_r", "type": "warp", "x": 9, "y": 25, "to": {"map": "town_01", "x": 10, "y": 1, "facing": "down"}}
+  ]
+}

@@ -1,0 +1,7 @@
+id,name,type,power,accuracy,pp,priority,category,effect,effect_chance
+1,Brace,Fire,40,100,25,0,attack,burn,10
+2,Foglia Rapida,Grass,34,100,30,1,attack,,0
+3,Getto d'Acqua,Water,42,100,25,0,attack,,0
+4,Testata,Normal,38,95,35,0,attack,,0
+5,Linfa,Grass,0,100,5,0,status,heal,100
+6,Ringhio,Normal,0,100,20,0,status,attack_down,100

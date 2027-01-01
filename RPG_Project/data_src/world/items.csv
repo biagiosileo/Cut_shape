@@ -1,0 +1,4 @@
+id,name,sprite,effect,value,description
+berry,Bacca Dolce,berry,heal_hp,20,Restituisce 20 PS a una creatura.
+bell,Campanella,bell,capture,1,Il suo suono invita una creatura selvatica a unirsi a te.
+lantern,Lanterna del Borgo,lantern,key,0,La luce che protegge Borgo Lumina.

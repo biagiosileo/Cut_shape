@@ -1,0 +1,77 @@
+{
+  "intro": [
+    {"say": "Borgo Lumina, tramonto. Da tre notti la Lanterna del borgo è spenta."},
+    {"say": "Nonna Ortensia ti aspetta nella piazza, vicino al laghetto."}
+  ],
+  "ortensia_start": [
+    {"who": "Ortensia", "say": "Eccoti! La Lanterna è sparita dal suo altare e le creature sono inquiete."},
+    {"who": "Ortensia", "say": "L'hanno vista a nord, in cima al Sentiero dei Salici. Non puoi andarci senza compagnia."},
+    {"who": "Ortensia", "say": "Questi tre si fidano di me. Chi viene con te?"},
+    {"choose_starter": [1, 2, 3], "level": 5},
+    {"set": "starter"},
+    {"give": "berry", "n": 3},
+    {"who": "Ortensia", "say": "Prendi anche queste bacche. Se siete stanchi, bevete alla fontana: rimette in forze."}
+  ],
+  "ortensia_wait": [
+    {"who": "Ortensia", "say": "Fuoco batte Erba, Erba batte Acqua, Acqua batte Fuoco. Il resto lo insegna la strada."}
+  ],
+  "ortensia_end": [
+    {"who": "Ortensia", "say": "La Lanterna! Allora brilla ancora..."},
+    {"take": "lantern", "n": 1},
+    {"set": "finished"},
+    {"who": "Ortensia", "say": "Hai riportato la luce, e un buon amico al tuo fianco. Il borgo te ne sarà grato."},
+    {"ending": true}
+  ],
+  "ortensia_after": [
+    {"who": "Ortensia", "say": "Guarda come splende. Il sentiero è ancora lì, se vuoi fare altri incontri."}
+  ],
+  "tommaso": [
+    {"who": "Tommaso", "say": "Nell'erba alta si nascondono le creature. Ci corro dentro apposta, io!"},
+    {"who": "Tommaso", "say": "E nell'orto c'è una bacca che nessuno raccoglie mai."}
+  ],
+  "gate": [
+    {"who": "Ortensia", "say": "Aspetta! Non uscire dal borgo senza una creatura. Vieni a parlarmi!"},
+    {"step": "down"}
+  ],
+  "lia_gift": [
+    {"who": "Lia", "say": "Studio le creature del sentiero. Ti regalo qualche campanella: meno PS hanno, più ascoltano."},
+    {"give": "bell", "n": 5},
+    {"set": "lia_gift"},
+    {"who": "Lia", "say": "Più avanti c'è Rino, che non fa passare nessuno. Arriva almeno al livello 7, o con due compagni."}
+  ],
+  "lia_after": [
+    {"who": "Lia", "say": "Una campanella funziona meglio se la creatura è stanca o scottata."}
+  ],
+  "rino_fight": [
+    {"who": "Rino", "say": "Alt! La Lanterna l'ho trovata io. Se la vuoi, dimostrami che sai proteggerla!"},
+    {"battle": "rino"},
+    {"set": "rino_beaten"},
+    {"who": "Rino", "say": "Va bene, va bene. Avevo solo paura del buio... È sull'altare, qui dietro."}
+  ],
+  "rino_after": [
+    {"who": "Rino", "say": "Riportala al borgo. E di' alla nonna che mi dispiace."}
+  ],
+  "take_lantern": [
+    {"say": "La Lanterna del Borgo è tiepida, come se ti aspettasse."},
+    {"give": "lantern", "n": 1},
+    {"set": "lantern"},
+    {"say": "Riportala a Ortensia."}
+  ],
+  "fountain": [
+    {"heal": true},
+    {"say": "L'acqua fresca rimette in forze tutta la squadra."}
+  ],
+  "bed": [
+    {"heal": true},
+    {"say": "Un riposino. La squadra è di nuovo in piena forma."}
+  ],
+  "sign_town": [
+    {"say": "BORGO LUMINA. A nord: Sentiero dei Salici."}
+  ],
+  "sign_route": [
+    {"say": "SENTIERO DEI SALICI. Attenzione all'erba alta."}
+  ],
+  "closed_door": [
+    {"say": "È chiusa. Da dentro arriva profumo di pane."}
+  ]
+}

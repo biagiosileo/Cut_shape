@@ -1,0 +1,40 @@
+{
+  "id": "town_01",
+  "name": "Borgo Lumina",
+  "tile_size": 16,
+  "rows": [
+    "TTTTTTTTT==TTTTTTTTT",
+    "T.......,==.,.....TT",
+    "T.RRRR...==...RRRR.T",
+    "T.RRRR...==...RRRR.T",
+    "T.WODW...==...WDOW.T",
+    "T...=....==....=...T",
+    "T...============...T",
+    "T,.......==.......,T",
+    "T..##.##.==..~~~~..T",
+    "T..#,,,#.==.~~~~~~.T",
+    "T..#,,,#.==.~~~~~~.T",
+    "T..#####.==..~~~~..T",
+    "T........==........T",
+    "T.,............,...T",
+    "TTTTTTTTTTTTTTTTTTTT"
+  ],
+  "spawn": {"x": 9, "y": 11, "facing": "up"},
+  "objects": [
+    {"id": "ortensia", "type": "npc", "sprite": "ortensia", "x": 12, "y": 7, "facing": "down", "events": [
+      {"when": ["!starter"], "run": "ortensia_start"},
+      {"when": ["lantern", "!finished"], "run": "ortensia_end"},
+      {"when": ["finished"], "run": "ortensia_after"},
+      {"when": [], "run": "ortensia_wait"}]},
+    {"id": "tommaso", "type": "npc", "sprite": "tommaso", "x": 13, "y": 13, "facing": "left", "events": [{"when": [], "run": "tommaso"}]},
+    {"id": "fountain", "type": "prop", "sprite": "fountain", "x": 7, "y": 7, "events": [{"when": [], "run": "fountain"}]},
+    {"id": "sign_town", "type": "prop", "sprite": "sign", "x": 8, "y": 1, "events": [{"when": [], "run": "sign_town"}]},
+    {"id": "town_berry", "type": "item", "sprite": "berry", "item": "berry", "n": 2, "x": 5, "y": 10},
+    {"id": "door_home", "type": "warp", "x": 4, "y": 4, "to": {"map": "house_01", "x": 4, "y": 5, "facing": "up"}},
+    {"id": "door_closed", "type": "prop", "x": 15, "y": 4, "events": [{"when": [], "run": "closed_door"}]},
+    {"id": "gate_l", "type": "trigger", "x": 9, "y": 1, "when": ["!starter"], "events": [{"when": [], "run": "gate"}]},
+    {"id": "gate_r", "type": "trigger", "x": 10, "y": 1, "when": ["!starter"], "events": [{"when": [], "run": "gate"}]},
+    {"id": "north_l", "type": "warp", "x": 9, "y": 0, "to": {"map": "route_01", "x": 8, "y": 24, "facing": "up"}},
+    {"id": "north_r", "type": "warp", "x": 10, "y": 0, "to": {"map": "route_01", "x": 9, "y": 24, "facing": "up"}}
+  ]
+}

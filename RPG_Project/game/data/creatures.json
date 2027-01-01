@@ -1,0 +1,84 @@
+[
+ {
+  "id": 1,
+  "name": "Flamaro",
+  "type1": "Fire",
+  "hp": 46,
+  "attack": 49,
+  "defense": 44,
+  "speed": 62,
+  "base_exp": 90,
+  "catch_rate": 0.6,
+  "sprite": "flamaro",
+  "learnset": [
+   {
+    "move_id": 4,
+    "level": 1
+   },
+   {
+    "move_id": 1,
+    "level": 1
+   },
+   {
+    "move_id": 6,
+    "level": 7
+   }
+  ],
+  "description": "Volpe-salamandra: la coda resta accesa anche sotto la pioggia."
+ },
+ {
+  "id": 2,
+  "name": "Mossling",
+  "type1": "Grass",
+  "hp": 55,
+  "attack": 52,
+  "defense": 50,
+  "speed": 40,
+  "base_exp": 90,
+  "catch_rate": 0.6,
+  "sprite": "mossling",
+  "learnset": [
+   {
+    "move_id": 4,
+    "level": 1
+   },
+   {
+    "move_id": 2,
+    "level": 1
+   },
+   {
+    "move_id": 5,
+    "level": 7
+   }
+  ],
+  "description": "Un sasso coperto di muschio che ha deciso di camminare."
+ },
+ {
+  "id": 3,
+  "name": "Gocciolo",
+  "type1": "Water",
+  "hp": 50,
+  "attack": 53,
+  "defense": 49,
+  "speed": 50,
+  "base_exp": 90,
+  "catch_rate": 0.6,
+  "sprite": "gocciolo",
+  "learnset": [
+   {
+    "move_id": 4,
+    "level": 1
+   },
+   {
+    "move_id": 3,
+    "level": 1
+   },
+   {
+    "move_id": 6,
+    "level": 7
+   }
+  ],
+  "description": "Nasce dalle sorgenti e si scioglie dal ridere."
+ }
+]
+

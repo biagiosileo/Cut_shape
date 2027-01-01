@@ -1,0 +1,75 @@
+[
+ {
+  "id": 1,
+  "name": "Brace",
+  "type": "Fire",
+  "power": 40,
+  "accuracy": 100,
+  "pp": 25,
+  "priority": 0,
+  "category": "attack",
+  "effect": "burn",
+  "effect_chance": 10
+ },
+ {
+  "id": 2,
+  "name": "Foglia Rapida",
+  "type": "Grass",
+  "power": 34,
+  "accuracy": 100,
+  "pp": 30,
+  "priority": 1,
+  "category": "attack",
+  "effect": "",
+  "effect_chance": 0
+ },
+ {
+  "id": 3,
+  "name": "Getto d'Acqua",
+  "type": "Water",
+  "power": 42,
+  "accuracy": 100,
+  "pp": 25,
+  "priority": 0,
+  "category": "attack",
+  "effect": "",
+  "effect_chance": 0
+ },
+ {
+  "id": 4,
+  "name": "Testata",
+  "type": "Normal",
+  "power": 38,
+  "accuracy": 95,
+  "pp": 35,
+  "priority": 0,
+  "category": "attack",
+  "effect": "",
+  "effect_chance": 0
+ },
+ {
+  "id": 5,
+  "name": "Linfa",
+  "type": "Grass",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 5,
+  "priority": 0,
+  "category": "status",
+  "effect": "heal",
+  "effect_chance": 100
+ },
+ {
+  "id": 6,
+  "name": "Ringhio",
+  "type": "Normal",
+  "power": 0,
+  "accuracy": 100,
+  "pp": 20,
+  "priority": 0,
+  "category": "status",
+  "effect": "attack_down",
+  "effect_chance": 100
+ }
+]
+

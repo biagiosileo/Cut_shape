@@ -1,0 +1,20 @@
+{
+  "id": "house_01",
+  "name": "Casa tua",
+  "tile_size": 16,
+  "rows": [
+    "XXXXXXXXXX",
+    "XIIIIIIIIX",
+    "X________X",
+    "X________X",
+    "X________X",
+    "X________X",
+    "XXXXMXXXXX"
+  ],
+  "spawn": {"x": 4, "y": 5, "facing": "up"},
+  "objects": [
+    {"id": "bed", "type": "prop", "sprite": "bed", "x": 1, "y": 2, "events": [{"when": [], "run": "bed"}]},
+    {"id": "home_berry", "type": "item", "sprite": "berry", "item": "berry", "n": 1, "x": 8, "y": 2},
+    {"id": "exit", "type": "warp", "x": 4, "y": 6, "to": {"map": "town_01", "x": 4, "y": 5, "facing": "down"}}
+  ]
+}

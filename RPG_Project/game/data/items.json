@@ -1,0 +1,27 @@
+[
+ {
+  "id": "berry",
+  "name": "Bacca Dolce",
+  "sprite": "berry",
+  "effect": "heal_hp",
+  "value": 20,
+  "description": "Restituisce 20 PS a una creatura."
+ },
+ {
+  "id": "bell",
+  "name": "Campanella",
+  "sprite": "bell",
+  "effect": "capture",
+  "value": 1,
+  "description": "Il suo suono invita una creatura selvatica a unirsi a te."
+ },
+ {
+  "id": "lantern",
+  "name": "Lanterna del Borgo",
+  "sprite": "lantern",
+  "effect": "key",
+  "value": 0,
+  "description": "La luce che protegge Borgo Lumina."
+ }
+]
+
