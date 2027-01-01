@@ -1,5 +1,8 @@
 // Carica i JSON esportati da R.
+import { embedded } from "./assets.js";
+
 const getJson = async path => {
+  if (embedded(path)) return embedded(path);
   const res = await fetch(path);
   if (!res.ok) throw new Error(`${path}: ${res.status}`);
   return res.json();

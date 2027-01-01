@@ -1,5 +1,5 @@
 // Prova completa nel browser: node tests/e2e/smoke.mjs [cartella-screenshot] [scenario]
-// Scenari: storia, finale, telefono, offline. Senza scenario li esegue tutti in parallelo.
+// Scenari: storia, finale, telefono, offline, unico (file singolo). Senza scenario li esegue tutti in parallelo.
 // Richiede Playwright. Gioca davvero, con tastiera o touch, fino al finale.
 import { spawn } from "node:child_process";
 import { createServer } from "node:http";
@@ -17,13 +17,17 @@ const server = createServer(async (req, res) => {
   const full = decodeURIComponent(new URL(req.url, "http://x").pathname);
   if (!full.startsWith("/gioco/")) return res.writeHead(404).end();
   const path = full.slice("/gioco".length);
+  if (ONLY === "unico") { // deve bastare un solo file: ogni altra richiesta fallisce
+    if (path !== "/") return res.writeHead(404).end();
+    return res.writeHead(200, { "content-type": "text/html" }).end(await readFile(join(ROOT, "../dist/borgo-lumina.html")));
+  }
   try {
     const body = await readFile(join(ROOT, normalize(path === "/" ? "/index.html" : path)));
     res.writeHead(200, { "content-type": TYPES[extname(path)] ?? "text/html" }).end(body);
   } catch { res.writeHead(404).end(); }
 });
 if (!ONLY) { // un processo per scenario: offline deve poter spegnere il proprio server
-  const codes = await Promise.all(["storia", "finale", "telefono", "offline"].map(n => new Promise(r =>
+  const codes = await Promise.all(["storia", "finale", "telefono", "offline", "unico"].map(n => new Promise(r =>
     spawn(process.execPath, [fileURLToPath(import.meta.url), SHOTS ?? "", n], { stdio: "inherit" }).on("exit", r))));
   process.exit(codes.some(c => c !== 0) ? 1 : 0);
 }
@@ -40,7 +44,7 @@ async function open(options, calm = true) {
   await page.waitForSelector("#title-menu button");
   return { context, page, errors };
 }
-const shot = (page, name) => SHOTS ? page.screenshot({ path: join(SHOTS, `${name}.png`) }) : null;
+const shot = (page, name) => SHOTS ? page.screenshot({ path: join(SHOTS, `${ONLY === "unico" ? "unico-" : ""}${name}.png`) }) : null;
 const st = page => page.evaluate(() => ({ ...window.__game.state, mode: window.__game.mode, busy: window.__game.busy, moving: window.__game.moving }));
 const KEYS = { up: "ArrowUp", down: "ArrowDown", left: "ArrowLeft", right: "ArrowRight", confirm: "e" };
 
@@ -220,6 +224,8 @@ async function phone() {
   await shot(page, "telefono-orizzontale"); await fits("orizzontale");
   await page.setViewportSize({ width: 375, height: 667 }); await page.waitForTimeout(150);
   await shot(page, "telefono-piccolo"); await fits("schermo piccolo");
+  await page.setViewportSize({ width: 375, height: 553 }); await page.waitForTimeout(150);
+  await shot(page, "telefono-basso"); await fits("schermo basso");
   assert.deepEqual(errors, []); await context.close();
   return "touch e layout";
 }
@@ -272,7 +278,7 @@ async function offline() {
 
 const deadline = new Promise((_, no) => setTimeout(() => no(new Error("Tempo scaduto")), 150000));
 let code = 0;
-try { console.log("ok  ", await Promise.race([{ storia: story, finale, telefono: phone, offline }[ONLY](), deadline])); }
+try { console.log("ok  ", await Promise.race([{ storia: story, finale, telefono: phone, offline, unico: phone }[ONLY](), deadline])); }
 catch (e) { code = 1; console.log("FAIL", ONLY, e.stack); }
 await browser.close();
 process.exit(code);

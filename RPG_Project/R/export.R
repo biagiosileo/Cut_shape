@@ -65,3 +65,56 @@ build_service_worker <- function(game_dir = "game", template = "scripts/service-
   writeLines(enc2utf8(out), file.path(game_dir, "service-worker.js"), useBytes = TRUE)
   version
 }
+
+#' Tutto il gioco in un solo file HTML, leggibile e senza strumenti esterni.
+#' Ogni modulo diventa una funzione che restituisce le proprie esportazioni.
+build_standalone <- function(game_dir = "game", out = "dist/borgo-lumina.html") {
+  text <- function(f) paste(readLines(file.path(game_dir, f), encoding = "UTF-8"), collapse = "\n")
+  uri <- function(f, mime) paste0("data:", mime, ";base64,",
+    gsub("\n", "", jsonlite::base64_enc(readBin(file.path(game_dir, f), "raw", 1e7)), fixed = TRUE))
+  swap <- function(x, from, to) {
+    if (!grepl(from, x, fixed = TRUE)) stop("build_standalone: manca ", from)
+    sub(from, to, x, fixed = TRUE)
+  }
+  files <- list.files(game_dir, recursive = TRUE)
+  images <- grep("^assets/(sprites|tiles)/|battle-bg", files, value = TRUE)
+  json <- grep("^data/", files, value = TRUE)
+  entries <- c(
+    vapply(images, function(f) sprintf('"./%s": "%s"', f, uri(f, "image/png")), ""),
+    vapply(json, function(f) sprintf('"./%s": %s', f, text(f)), ""))
+
+  names_js <- sub("\\.js$", "", basename(grep("^js/", files, value = TRUE)))
+  src <- lapply(names_js, function(n) text(file.path("js", paste0(n, ".js"))))
+  names(src) <- names_js
+  import_re <- 'import \\{([^}]*)\\} from "\\./([a-z_]+)\\.js";'
+  deps <- lapply(src, function(s) sub(import_re, "\\2", regmatches(s, gregexpr(import_re, s))[[1]]))
+  order <- character()
+  while (length(order) < length(src)) {
+    ready <- setdiff(names(src)[vapply(deps, function(d) all(d %in% order), NA)], order)
+    if (!length(ready)) stop("build_standalone: import circolari")
+    order <- c(order, ready)
+  }
+  modules <- vapply(order, function(n) {
+    s <- src[[n]]
+    exports <- sub("^export (async )?(function|const) ", "",
+                   regmatches(s, gregexpr("(?m)^export (async )?(function|const) \\w+", s, perl = TRUE))[[1]])
+    s <- gsub(import_re, "const {\\1} = M.\\2;", s)
+    s <- gsub("(?m)^export ", "", s, perl = TRUE)
+    if (grepl("(?m)^import ", s, perl = TRUE)) stop("build_standalone: import non riconosciuto in ", n)
+    sprintf("// ---- %s.js\nM.%s = (() => {\n%s\nreturn { %s };\n})();", n, n, s, paste(exports, collapse = ", "))
+  }, "")
+  js <- paste(c('"use strict";', paste0("globalThis.LUMINA_FILES = {\n", paste(entries, collapse = ",\n"), "\n};"),
+                "const M = {};", modules), collapse = "\n")
+  js <- gsub("</script", "<\\/script", js, fixed = TRUE)
+  css <- swap(text("css/game.css"), "../assets/fonts/jersey-15.woff2", uri("assets/fonts/jersey-15.woff2", "font/woff2"))
+
+  html <- text("index.html")
+  html <- swap(html, '<link rel="manifest" href="./manifest.webmanifest">\n', "")
+  html <- swap(html, "./assets/icon-192.png", uri("assets/icon-192.png", "image/png"))
+  html <- swap(html, '<link rel="apple-touch-icon" href="./assets/icon-180.png">\n', "")
+  parts <- strsplit(html, '<link rel="stylesheet" href="./css/game.css">', fixed = TRUE)[[1]]
+  tail <- strsplit(parts[2], '<script type="module" src="./js/main.js"></script>', fixed = TRUE)[[1]]
+  dir.create(dirname(out), recursive = TRUE, showWarnings = FALSE)
+  writeLines(enc2utf8(c(parts[1], "<style>", css, "</style>", tail[1], "<script>", js, "</script>", tail[2])), out, useBytes = TRUE)
+  invisible(out)
+}

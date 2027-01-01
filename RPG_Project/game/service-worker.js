@@ -1,5 +1,5 @@
 // File generato da R (build_service_worker). Non modificarlo a mano.
-const CACHE = "lumina-e30f45f946";
+const CACHE = "lumina-3ab96a035c";
 const FILES = [
   "./",
   "./assets/battle-bg.png",
@@ -35,6 +35,7 @@ const FILES = [
   "./data/tiles.json",
   "./data/trainers.json",
   "./index.html",
+  "./js/assets.js",
   "./js/audio.js",
   "./js/battle.js",
   "./js/battle_scene.js",

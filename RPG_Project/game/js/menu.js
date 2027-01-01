@@ -1,4 +1,5 @@
 // Menu di pausa, squadra, borsa, salvataggi e impostazioni.
+import { asset } from "./assets.js";
 import { expForLevel, statsOf } from "./battle.js";
 import { ACTIONS, DEFAULT_KEYS } from "./input.js";
 import { SLOTS, packSave, validateSave } from "./storage.js";
@@ -15,7 +16,7 @@ export function createMenus({ data, ui, input, storage, settings, saveSettings, 
   function creatureCard(c, actions = []) {
     const d = data.creature(c.creature_id), s = statsOf(data, c);
     return el("article", { class: "creature" },
-      el("img", { src: `./assets/sprites/${d.sprite}.png`, alt: "", width: 96, height: 96 }),
+      el("img", { src: asset(`./assets/sprites/${d.sprite}.png`), alt: "", width: 96, height: 96 }),
       el("div", {}, el("h3", {}, `${d.name} `, el("small", {}, `Lv ${c.level}`)),
         el("p", {}, el("span", { class: `tag t-${d.type1}` }, typeLabel(d.type1)), ` ${c.hp}/${s.max_hp} PS${c.status ? " · Scottatura" : ""}`),
         el("p", { class: "dim" }, `Attacco ${s.attack} · Difesa ${s.defense} · Velocità ${s.speed}`),
@@ -35,7 +36,7 @@ export function createMenus({ data, ui, input, storage, settings, saveSettings, 
     const ids = Object.keys(game.state.inventory);
     return ids.length ? ids.map(id => {
       const it = data.item(id);
-      return el("article", { class: "item" }, el("img", { src: `./assets/sprites/${it.sprite}.png`, alt: "", width: 48, height: 48 }),
+      return el("article", { class: "item" }, el("img", { src: asset(`./assets/sprites/${it.sprite}.png`), alt: "", width: 48, height: 48 }),
         el("div", {}, el("h3", {}, `${it.name} ×${game.state.inventory[id]}`), el("p", {}, it.description)),
         it.effect === "heal_hp" ? btn("Usa", () => done(id)) : null);
     }) : el("p", {}, "La borsa è vuota.");

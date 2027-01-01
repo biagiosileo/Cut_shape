@@ -1,10 +1,11 @@
 // Disegno su Canvas 240x160 (15x10 tile da 16 px), ingrandito dal CSS.
+import { asset } from "./assets.js";
 import { visibleObjects } from "./world.js";
 export const W = 240, H = 160, T = 16;
 
 const loadImage = src => new Promise((resolve, reject) => {
   const i = new Image();
-  i.onload = () => resolve(i); i.onerror = () => reject(new Error(`Immagine mancante: ${src}`)); i.src = src;
+  i.onload = () => resolve(i); i.onerror = () => reject(new Error(`Immagine mancante: ${src}`)); i.src = asset(src);
 });
 
 export async function createRenderer(canvas, data) {

@@ -6,4 +6,5 @@ if ("--sprites" %in% commandArgs(TRUE)) { build_sprites(); cat("Sprite rigenerat
 src <- load_source()
 export_game_data(src)
 export_fixtures(src)
+build_standalone()
 cat("Dati validati ed esportati. Cache:", build_service_worker(), "\n")

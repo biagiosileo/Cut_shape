@@ -1,4 +1,5 @@
 // Avvio, ciclo di gioco e interprete degli eventi definiti nei dialoghi.
+import { asset } from "./assets.js";
 import { healCreature, makeCreature, makeRng, statsOf } from "./battle.js";
 import { createAudio } from "./audio.js";
 import { createBattle } from "./battle_scene.js";
@@ -16,7 +17,7 @@ const STEP_MS = 190, RUN_MS = 115;
 // Niente cache offline dentro l'editor Shiny: mostrerebbe dati vecchi.
 // Si risolve a true quando il primo download per l'offline è completo.
 const offlineReady = (async () => {
-  if (!("serviceWorker" in navigator) || window.self !== window.top || new URLSearchParams(location.search).has("dev")) return false;
+  if (!("serviceWorker" in navigator) || window.self !== window.top || globalThis.LUMINA_FILES || new URLSearchParams(location.search).has("dev")) return false;
   const first = !navigator.serviceWorker.controller;
   try {
     await navigator.serviceWorker.register("./service-worker.js");
@@ -34,6 +35,7 @@ async function boot() {
   const input = createInput(), audio = createAudio();
   const ui = createUI({ panel: $("panel"), sheetRoot: $("sheets"), toastRoot: $("toast"), audio, settings });
   const renderer = await createRenderer($("game-canvas"), data);
+  new ResizeObserver(() => $("stage").style.setProperty("--cq", `${$("stage").clientWidth / 100}px`)).observe($("stage"));
   const applySettings = () => {
     audio.enabled = settings.sound;
     document.documentElement.dataset.text = settings.text;
@@ -115,13 +117,13 @@ async function boot() {
   const chooseStarter = ids => ui.sheet("Chi viene con te?", done => el("div", { class: "starters" }, ...ids.map(id => {
     const c = data.creature(id);
     return el("button", { type: "button", class: `starter t-${c.type1}`, onclick: () => done(id) },
-      el("img", { src: `./assets/sprites/${c.sprite}.png`, alt: "", width: 144, height: 144 }),
+      el("img", { src: asset(`./assets/sprites/${c.sprite}.png`), alt: "", width: 144, height: 144 }),
       el("b", {}, c.name), el("span", { class: "tag" }, data.rules.types[c.type1].label), el("span", {}, c.description));
   })), { closeLabel: null });
 
   const ending = () => ui.sheet("La luce è tornata", done => [
     el("p", {}, "La Lanterna splende di nuovo su Borgo Lumina."),
-    el("div", { class: "team" }, ...state.party.map(c => el("figure", {}, el("img", { src: `./assets/sprites/${data.creature(c.creature_id).sprite}.png`, alt: "", width: 96, height: 96 }),
+    el("div", { class: "team" }, ...state.party.map(c => el("figure", {}, el("img", { src: asset(`./assets/sprites/${data.creature(c.creature_id).sprite}.png`), alt: "", width: 96, height: 96 }),
       el("figcaption", {}, `${data.creature(c.creature_id).name} Lv ${c.level}`)))),
     el("p", {}, `Hai completato la storia in ${Math.max(1, Math.round(state.play_seconds / 60))} minuti. Puoi continuare a esplorare.`),
     el("button", { type: "button", onclick: () => done() }, "Continua")], { closeLabel: null });

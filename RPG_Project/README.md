@@ -31,6 +31,8 @@ Per provare la PWA da sola: `Rscript scripts/serve.R`, poi <http://localhost:808
 
 Gli eventi dei dialoghi sono dati: `say`, `set`, `give`, `take`, `heal`, `battle`, `choose_starter`, `step`, `ending`. Gli oggetti di mappa usano `when` con i flag (`"!flag"` = non ancora impostato).
 
+`build.R` crea anche `dist/borgo-lumina.html`: tutto il gioco in un solo file, comodo da inviare o aprire su un computer. Non è una PWA: per l'offline su iPhone serve la cartella `game/` pubblicata.
+
 ## Regole
 
 - PS = `floor(2 * base * L / 100) + 2L + 15`; altre statistiche = `floor(2 * base * L / 100) + 5`.
