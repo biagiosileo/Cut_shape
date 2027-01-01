@@ -13,7 +13,10 @@ const { chromium, devices } = createRequire(import.meta.url)("playwright");
 const ROOT = fileURLToPath(new URL("../../game/", import.meta.url)), SHOTS = process.argv[2], ONLY = process.argv[3];
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".woff2": "font/woff2", ".webmanifest": "application/manifest+json" };
 const server = createServer(async (req, res) => {
-  const path = decodeURIComponent(new URL(req.url, "http://x").pathname);
+  // Il gioco sta in una sottocartella, come su GitHub Pages.
+  const full = decodeURIComponent(new URL(req.url, "http://x").pathname);
+  if (!full.startsWith("/gioco/")) return res.writeHead(404).end();
+  const path = full.slice("/gioco".length);
   try {
     const body = await readFile(join(ROOT, normalize(path === "/" ? "/index.html" : path)));
     res.writeHead(200, { "content-type": TYPES[extname(path)] ?? "text/html" }).end(body);
@@ -25,7 +28,7 @@ if (!ONLY) { // un processo per scenario: offline deve poter spegnere il proprio
   process.exit(codes.some(c => c !== 0) ? 1 : 0);
 }
 await new Promise(r => server.listen(0, "127.0.0.1", r));
-const URL_ = `http://127.0.0.1:${server.address().port}/`;
+const URL_ = `http://127.0.0.1:${server.address().port}/gioco/`;
 const browser = await chromium.launch();
 
 async function open(options, calm = true) {
@@ -224,7 +227,7 @@ async function phone() {
 // 3. Offline: nuova partita, combattimento, salvataggio, ricarica, tutto senza rete.
 async function offline() {
   const { page, errors, context } = await open({ viewport: { width: 1000, height: 800 } });
-  await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+  await page.waitForFunction(() => document.querySelector("#toast").textContent.includes("offline"));
   await page.waitForFunction(() => navigator.serviceWorker.controller);
   await context.setOffline(true); server.closeAllConnections(); await new Promise(r => server.close(r));
   await page.reload(); await page.waitForSelector("#title-menu button");

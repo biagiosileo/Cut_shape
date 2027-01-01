@@ -13,6 +13,19 @@ import { DIRS, OPPOSITE, eventFor, inFront, inside, isBlocked, objectAt, pickedF
 const $ = id => document.getElementById(id);
 const STEP_MS = 190, RUN_MS = 115;
 
+// Niente cache offline dentro l'editor Shiny: mostrerebbe dati vecchi.
+// Si risolve a true quando il primo download per l'offline è completo.
+const offlineReady = (async () => {
+  if (!("serviceWorker" in navigator) || window.self !== window.top || new URLSearchParams(location.search).has("dev")) return false;
+  const first = !navigator.serviceWorker.controller;
+  try {
+    await navigator.serviceWorker.register("./service-worker.js");
+    await navigator.serviceWorker.ready;
+    navigator.storage?.persist?.().catch(() => {}); // chiede al browser di non eliminare i salvataggi
+    return first;
+  } catch (err) { console.warn("Service Worker non registrato", err); return false; }
+})();
+
 async function boot() {
   const data = await loadData();
   const storage = await openStorage();
@@ -274,15 +287,10 @@ async function boot() {
   });
   $("loading").remove();
   title();
+  offlineReady.then(first => { if (first) ui.toast("Pronto: ora puoi giocare anche offline"); });
 }
 
 boot().catch(e => {
   console.error(e);
   $("loading").textContent = "Il gioco non si è avviato. Controlla la connessione e ricarica la pagina.";
 });
-
-// Niente cache offline dentro l'editor Shiny: mostrerebbe dati vecchi.
-if ("serviceWorker" in navigator && window.self === window.top && !new URLSearchParams(location.search).has("dev")) {
-  addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js")
-    .catch(err => console.warn("Service Worker non registrato", err)));
-}

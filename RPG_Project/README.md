@@ -48,7 +48,12 @@ npm test                      # Node 20 o successivo, nessuna dipendenza
 npm run e2e                   # facoltativo, richiede Playwright
 ```
 
-Poi pubblicare `game/` su un hosting HTTPS. Su iPhone: Safari, Condividi, Aggiungi alla schermata Home.
+## Sul telefono, offline
+
+1. Pubblicare `game/` su un hosting HTTPS. Il workflow `.github/workflows/pages.yml` lo fa su GitHub Pages a ogni modifica su `main`, dopo aver scelto Settings > Pages > Source: GitHub Actions. Il sito è pubblico.
+2. Aprire l'indirizzo sul telefono. iPhone: Safari, Condividi, Aggiungi alla schermata Home. Android: Chrome, menu, Installa app.
+3. Aprire il gioco **dall'icona** una volta con la rete e attendere "Pronto: ora puoi giocare anche offline". Su iPhone l'app installata può avere una memoria separata da Safari.
+4. Provare in modalità aereo.
 
 ## Da fare
 
